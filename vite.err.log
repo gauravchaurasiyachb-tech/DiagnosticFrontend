@@ -1,0 +1,305 @@
+[baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+[2m10:22:11 am[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "../features/diagnostic/pages/DiagnosticDashboard" from "src/app/App.tsx". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mF:/Company/WebProject/Arogya/Frontend/src/app/App.tsx[39m:26:32
+[33m  38 |  import ApprovalQueue from "../features/diagnostic/pages/ReportApproval/ApprovalQueue";
+  39 |  import TestMaster from "../features/diagnostic/pages/Masters/TestMaster";
+  40 |  import DiagnosticDashboard from "../features/diagnostic/pages/DiagnosticDashboard";
+     |                                   ^
+  41 |  const queryClient = new QueryClient({
+  42 |    defaultOptions: {[39m
+      at TransformPluginContext._formatError (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49258:41)
+      at TransformPluginContext.error (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49253:16)
+      at normalizeUrl (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64307:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64439:39
+      at async Promise.all (index 25)
+      at async TransformPluginContext.transform (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64366:7)
+      at async PluginContainer.transform (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49099:18)
+      at async loadAndTransform (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:51978:27)
+[2m10:22:11 am[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "../features/diagnostic/pages/DiagnosticDashboard" from "src/app/App.tsx". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mF:/Company/WebProject/Arogya/Frontend/src/app/App.tsx[39m:26:32
+[33m  38 |  import ApprovalQueue from "../features/diagnostic/pages/ReportApproval/ApprovalQueue";
+  39 |  import TestMaster from "../features/diagnostic/pages/Masters/TestMaster";
+  40 |  import DiagnosticDashboard from "../features/diagnostic/pages/DiagnosticDashboard";
+     |                                   ^
+  41 |  const queryClient = new QueryClient({
+  42 |    defaultOptions: {[39m
+      at TransformPluginContext._formatError (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49258:41)
+      at TransformPluginContext.error (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49253:16)
+      at normalizeUrl (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64307:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64439:39
+      at async Promise.all (index 25)
+      at async TransformPluginContext.transform (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64366:7)
+      at async PluginContainer.transform (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49099:18)
+      at async loadAndTransform (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:51978:27)
+[2m10:22:12 am[22m [31m[1m[vite][22m[39m Pre-transform error: Failed to resolve import "../../../shared/services/apiClient" from "src/features/diagnostic/services/patientService.ts". Does the file exist?
+[2m10:22:12 am[22m [31m[1m[vite][22m[39m Pre-transform error: Failed to resolve import "../../../shared/services/apiClient" from "src/features/diagnostic/services/labOrderService.ts". Does the file exist?
+[2m10:22:12 am[22m [31m[1m[vite][22m[39m Pre-transform error: Failed to resolve import "../../../shared/services/apiClient" from "src/features/diagnostic/services/labOrderService.ts". Does the file exist?
+[2m10:22:17 am[22m [31m[1m[vite][22m[39m Pre-transform error: Failed to resolve import "../features/diagnostic/pages/DiagnosticDashboard" from "src/app/App.tsx". Does the file exist?
+[2m10:22:17 am[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "../features/diagnostic/pages/DiagnosticDashboard" from "src/app/App.tsx". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mF:/Company/WebProject/Arogya/Frontend/src/app/App.tsx[39m:26:32
+[33m  38 |  import ApprovalQueue from "../features/diagnostic/pages/ReportApproval/ApprovalQueue";
+  39 |  import TestMaster from "../features/diagnostic/pages/Masters/TestMaster";
+  40 |  import DiagnosticDashboard from "../features/diagnostic/pages/DiagnosticDashboard";
+     |                                   ^
+  41 |  const queryClient = new QueryClient({
+  42 |    defaultOptions: {[39m
+      at TransformPluginContext._formatError (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49258:41)
+      at TransformPluginContext.error (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49253:16)
+      at normalizeUrl (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64307:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64439:39
+      at async Promise.all (index 25)
+      at async TransformPluginContext.transform (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64366:7)
+      at async PluginContainer.transform (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49099:18)
+      at async loadAndTransform (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:51978:27)
+      at async viteTransformMiddleware (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:62106:24)
+[2m10:22:17 am[22m [31m[1m[vite][22m[39m Pre-transform error: Failed to resolve import "../features/diagnostic/pages/DiagnosticDashboard" from "src/app/App.tsx". Does the file exist?
+[2m10:22:46 am[22m [31m[1m[vite][22m[39m Pre-transform error: Failed to resolve import "../features/diagnostic/pages/DiagnosticDashboard" from "src/app/App.tsx". Does the file exist?
+[2m10:22:46 am[22m [31m[1m[vite][22m[39m Pre-transform error: Failed to resolve import "../features/diagnostic/pages/DiagnosticDashboard" from "src/app/App.tsx". Does the file exist?
+[2m10:22:47 am[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "../features/diagnostic/pages/DiagnosticDashboard" from "src/app/App.tsx". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mF:/Company/WebProject/Arogya/Frontend/src/app/App.tsx[39m:26:32
+[33m  38 |  import ApprovalQueue from "../features/diagnostic/pages/ReportApproval/ApprovalQueue";
+  39 |  import TestMaster from "../features/diagnostic/pages/Masters/TestMaster";
+  40 |  import DiagnosticDashboard from "../features/diagnostic/pages/DiagnosticDashboard";
+     |                                   ^
+  41 |  const queryClient = new QueryClient({
+  42 |    defaultOptions: {[39m
+      at TransformPluginContext._formatError (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49258:41)
+      at TransformPluginContext.error (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49253:16)
+      at normalizeUrl (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64307:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64439:39
+      at async Promise.all (index 25)
+      at async TransformPluginContext.transform (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64366:7)
+      at async PluginContainer.transform (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49099:18)
+      at async loadAndTransform (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:51978:27)
+      at async viteTransformMiddleware (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:62106:24)
+[2m10:22:48 am[22m [31m[1m[vite][22m[39m Pre-transform error: Failed to resolve import "../../../shared/services/apiClient" from "src/features/diagnostic/services/labOrderService.ts". Does the file exist?
+[2m10:22:48 am[22m [31m[1m[vite][22m[39m Pre-transform error: Failed to resolve import "../../../shared/services/apiClient" from "src/features/diagnostic/services/patientService.ts". Does the file exist?
+[2m10:22:48 am[22m [31m[1m[vite][22m[39m Pre-transform error: Failed to resolve import "../../../shared/services/apiClient" from "src/features/diagnostic/services/labOrderService.ts". Does the file exist?
+[2m10:22:58 am[22m [31m[1m[vite][22m[39m Pre-transform error: Failed to resolve import "../../../shared/services/apiClient" from "src/features/diagnostic/services/patientService.ts". Does the file exist?
+[2m10:22:58 am[22m [31m[1m[vite][22m[39m Pre-transform error: Failed to resolve import "../../../shared/services/apiClient" from "src/features/diagnostic/services/labOrderService.ts". Does the file exist?
+[2m10:22:58 am[22m [31m[1m[vite][22m[39m Pre-transform error: Failed to resolve import "../../../shared/services/apiClient" from "src/features/diagnostic/services/labOrderService.ts". Does the file exist?
+[2m10:23:00 am[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "../../../shared/services/apiClient" from "src/features/diagnostic/services/patientService.ts". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mF:/Company/WebProject/Arogya/Frontend/src/features/diagnostic/services/patientService.ts[39m:1:22
+[33m  1  |  import apiClient from "../../../shared/services/apiClient";
+     |                         ^
+  2  |  export const patientService = {
+  3  |    register: async (data) => {[39m
+      at TransformPluginContext._formatError (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49258:41)
+      at TransformPluginContext.error (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49253:16)
+      at normalizeUrl (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64307:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64439:39
+      at async Promise.all (index 0)
+      at async TransformPluginContext.transform (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64366:7)
+      at async PluginContainer.transform (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49099:18)
+      at async loadAndTransform (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:51978:27)
+      at async viteTransformMiddleware (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:62106:24)
+[2m10:23:00 am[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "../../../shared/services/apiClient" from "src/features/diagnostic/services/labOrderService.ts". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mF:/Company/WebProject/Arogya/Frontend/src/features/diagnostic/services/labOrderService.ts[39m:1:22
+[33m  1  |  import apiClient from "../../../shared/services/apiClient";
+     |                         ^
+  2  |  export const labOrderService = {
+  3  |    create: async (data) => {[39m
+      at TransformPluginContext._formatError (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49258:41)
+      at TransformPluginContext.error (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49253:16)
+      at normalizeUrl (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64307:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64439:39
+      at async Promise.all (index 0)
+      at async TransformPluginContext.transform (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64366:7)
+      at async PluginContainer.transform (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49099:18)
+      at async loadAndTransform (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:51978:27)
+      at async viteTransformMiddleware (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:62106:24)
+[2m10:23:25 am[22m [31m[1m[vite][22m[39m Pre-transform error: Failed to resolve import "../../../shared/services/apiClient" from "src/features/diagnostic/services/labOrderService.ts". Does the file exist?
+[2m10:23:26 am[22m [31m[1m[vite][22m[39m Pre-transform error: Failed to resolve import "../../../shared/services/apiClient" from "src/features/diagnostic/services/labOrderService.ts". Does the file exist?
+[2m10:23:28 am[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "../../../shared/services/apiClient" from "src/features/diagnostic/services/labOrderService.ts". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mF:/Company/WebProject/Arogya/Frontend/src/features/diagnostic/services/labOrderService.ts[39m:1:22
+[33m  1  |  import apiClient from "../../../shared/services/apiClient";
+     |                         ^
+  2  |  export const labOrderService = {
+  3  |    create: async (data) => {[39m
+      at TransformPluginContext._formatError (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49258:41)
+      at TransformPluginContext.error (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49253:16)
+      at normalizeUrl (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64307:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64439:39
+      at async Promise.all (index 0)
+      at async TransformPluginContext.transform (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64366:7)
+      at async PluginContainer.transform (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49099:18)
+      at async loadAndTransform (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:51978:27)
+      at async viteTransformMiddleware (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:62106:24)
+[2m10:23:28 am[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "../../../shared/services/apiClient" from "src/features/diagnostic/services/patientService.ts". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mF:/Company/WebProject/Arogya/Frontend/src/features/diagnostic/services/patientService.ts[39m:1:22
+[33m  1  |  import apiClient from "../../../shared/services/apiClient";
+     |                         ^
+  2  |  export const patientService = {
+  3  |    register: async (data) => {[39m
+      at TransformPluginContext._formatError (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49258:41)
+      at TransformPluginContext.error (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49253:16)
+      at normalizeUrl (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64307:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64439:39
+      at async Promise.all (index 0)
+      at async TransformPluginContext.transform (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64366:7)
+      at async PluginContainer.transform (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49099:18)
+      at async loadAndTransform (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:51978:27)
+      at async viteTransformMiddleware (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:62106:24)
+[2m10:30:56 am[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "../../../shared/services/apiClient" from "src/features/diagnostic/services/patientService.ts". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mF:/Company/WebProject/Arogya/Frontend/src/features/diagnostic/services/patientService.ts[39m:1:22
+[33m  1  |  import apiClient from "../../../shared/services/apiClient";
+     |                         ^
+  2  |  export const patientService = {
+  3  |    register: async (data) => {[39m
+      at TransformPluginContext._formatError (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49258:41)
+      at TransformPluginContext.error (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49253:16)
+      at normalizeUrl (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64307:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64439:39
+      at async Promise.all (index 0)
+      at async TransformPluginContext.transform (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64366:7)
+      at async PluginContainer.transform (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49099:18)
+      at async loadAndTransform (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:51978:27)
+      at async viteTransformMiddleware (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:62106:24)
+[2m10:30:56 am[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "../../../shared/services/apiClient" from "src/features/diagnostic/services/labOrderService.ts". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mF:/Company/WebProject/Arogya/Frontend/src/features/diagnostic/services/labOrderService.ts[39m:1:22
+[33m  1  |  import apiClient from "../../../shared/services/apiClient";
+     |                         ^
+  2  |  export const labOrderService = {
+  3  |    create: async (data) => {[39m
+      at TransformPluginContext._formatError (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49258:41)
+      at TransformPluginContext.error (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49253:16)
+      at normalizeUrl (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64307:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64439:39
+      at async Promise.all (index 0)
+      at async TransformPluginContext.transform (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64366:7)
+      at async PluginContainer.transform (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49099:18)
+      at async loadAndTransform (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:51978:27)
+      at async viteTransformMiddleware (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:62106:24)
+[2m10:34:48 am[22m [31m[1m[vite][22m[39m Pre-transform error: Failed to resolve import "../../../shared/services/apiClient" from "src/features/diagnostic/services/patientService.ts". Does the file exist?
+[2m10:34:48 am[22m [31m[1m[vite][22m[39m Pre-transform error: Failed to resolve import "../../../shared/services/apiClient" from "src/features/diagnostic/services/labOrderService.ts". Does the file exist?
+[2m10:34:48 am[22m [31m[1m[vite][22m[39m Pre-transform error: Failed to resolve import "../../../shared/services/apiClient" from "src/features/diagnostic/services/labOrderService.ts". Does the file exist?
+[2m10:34:48 am[22m [31m[1m[vite][22m[39m Pre-transform error: Failed to resolve import "../../../shared/services/apiClient" from "src/features/diagnostic/services/labOrderService.ts". Does the file exist?
+[2m10:34:52 am[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "../../../shared/services/apiClient" from "src/features/diagnostic/services/patientService.ts". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mF:/Company/WebProject/Arogya/Frontend/src/features/diagnostic/services/patientService.ts[39m:1:22
+[33m  1  |  import apiClient from "../../../shared/services/apiClient";
+     |                         ^
+  2  |  export const patientService = {
+  3  |    register: async (data) => {[39m
+      at TransformPluginContext._formatError (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49258:41)
+      at TransformPluginContext.error (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49253:16)
+      at normalizeUrl (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64307:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64439:39
+      at async Promise.all (index 0)
+      at async TransformPluginContext.transform (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64366:7)
+      at async PluginContainer.transform (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49099:18)
+      at async loadAndTransform (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:51978:27)
+      at async viteTransformMiddleware (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:62106:24)
+[2m10:34:52 am[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "../../../shared/services/apiClient" from "src/features/diagnostic/services/labOrderService.ts". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mF:/Company/WebProject/Arogya/Frontend/src/features/diagnostic/services/labOrderService.ts[39m:1:22
+[33m  1  |  import apiClient from "../../../shared/services/apiClient";
+     |                         ^
+  2  |  export const labOrderService = {
+  3  |    create: async (data) => {[39m
+      at TransformPluginContext._formatError (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49258:41)
+      at TransformPluginContext.error (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49253:16)
+      at normalizeUrl (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64307:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64439:39
+      at async Promise.all (index 0)
+      at async TransformPluginContext.transform (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64366:7)
+      at async PluginContainer.transform (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49099:18)
+      at async loadAndTransform (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:51978:27)
+      at async viteTransformMiddleware (file:///F:/Company/WebProject/Arogya/Frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:62106:24)
+[2m10:40:56 am[22m [31m[1m[vite][22m[39m Pre-transform error: Failed to resolve import "../../../shared/services/" from "src/features/diagnostic/services/labOrderService.ts". Does the file exist?
+[2m10:40:56 am[22m [31m[1m[vite][22m[39m Pre-transform error: Failed to resolve import "../../../shared/services/" from "src/features/diagnostic/services/labOrderService.ts". Does the file exist?
+[2m10:40:56 am[22m [31m[1m[vite][22m[39m Pre-transform error: Failed to resolve import "../../../shared/services/" from "src/features/diagnostic/services/labOrderService.ts". Does the file exist?
+[2m3:08:06 pm[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/diagnostic/orders[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m3:08:16 pm[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/diagnostic/orders[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m3:08:17 pm[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/diagnostic/orders[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m3:08:57 pm[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/diagnostic/orders[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m3:08:58 pm[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/diagnostic/orders[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m3:09:00 pm[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/diagnostic/orders[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m3:09:01 pm[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/diagnostic/orders[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m3:09:02 pm[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/diagnostic/orders[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m3:09:04 pm[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/diagnostic/orders[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m3:09:14 pm[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/diagnostic/orders[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m3:09:16 pm[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/diagnostic/orders[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m3:09:17 pm[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/diagnostic/orders[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m3:09:18 pm[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/diagnostic/orders[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m3:09:18 pm[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/diagnostic/orders[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m3:09:22 pm[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/diagnostic/orders[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m3:09:23 pm[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/diagnostic/orders[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m3:09:50 pm[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/diagnostic/orders[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m3:09:52 pm[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/diagnostic/orders[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)

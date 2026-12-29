@@ -1,0 +1,109 @@
+
+> arogya-frontend@1.0.0 dev
+> vite --host 0.0.0.0
+
+
+  [32m[1mVITE[22m v5.4.21[39m  [2mready in [0m[1m4639[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m3000[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://10.202.80.229:[1m3000[22m/[39m
+[2m10:19:07 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/app/App.tsx[22m
+[2m10:22:10 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/app/App.tsx[22m
+[2m10:22:10 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/app/App.tsx[22m
+[2m10:22:16 am[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/app/App.tsx[22m
+[2m10:22:17 am[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/app/App.tsx[22m
+[2m10:22:45 am[22m [36m[1m[vite][22m[39m [32m✨ new dependencies optimized: [33m@mui/icons-material/PersonAdd, @mui/icons-material/CheckCircle, @mui/icons-material/QrCodeScanner, @mui/icons-material/Print, @mui/icons-material/Biotech, @mui/icons-material/Assignment, @mui/icons-material/Save, @mui/icons-material/Science, @mui/icons-material/Warning, @mui/icons-material/Verified, @mui/icons-material/Add, @mui/icons-material/MedicalServices[32m[39m
+[2m10:22:45 am[22m [36m[1m[vite][22m[39m [32m✨ optimized dependencies changed. reloading[39m
+[2m10:22:57 am[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/features/diagnostic/pages/DiagnosticDashboard.tsx[22m
+[2m10:23:25 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/app/App.tsx[22m
+[2m10:23:25 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/diagnostic/pages/DiagnosticDashboard.tsx[22m
+[2m10:30:54 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/dashboard/components/ModernSidebar.tsx[22m
+[2m10:30:54 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/dashboard/components/ModernSidebar.tsx[22m
+[2m10:30:54 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/dashboard/components/ModernSidebar.tsx[22m
+[2m10:30:54 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/dashboard/components/ModernSidebar.tsx[22m
+[2m10:34:48 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/diagnostic/pages/PatientRegistration/PatientRegistration.tsx, /src/features/diagnostic/pages/LabOrder/LabOrderRegistration.tsx, /src/features/diagnostic/pages/ReportApproval/ApprovalQueue.tsx, /src/features/diagnostic/pages/DiagnosticDashboard.tsx[22m
+[2m10:37:41 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/diagnostic/pages/PatientRegistration/PatientRegistration.tsx, /src/features/diagnostic/pages/LabOrder/LabOrderRegistration.tsx, /src/features/diagnostic/pages/ReportApproval/ApprovalQueue.tsx, /src/features/diagnostic/pages/DiagnosticDashboard.tsx[22m
+[2m10:40:51 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/diagnostic/pages/LabOrder/LabOrderRegistration.tsx, /src/features/diagnostic/pages/ReportApproval/ApprovalQueue.tsx, /src/features/diagnostic/pages/DiagnosticDashboard.tsx[22m
+[2m10:40:55 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/diagnostic/pages/LabOrder/LabOrderRegistration.tsx, /src/features/diagnostic/pages/ReportApproval/ApprovalQueue.tsx, /src/features/diagnostic/pages/DiagnosticDashboard.tsx[22m
+[2m10:40:57 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/diagnostic/pages/LabOrder/LabOrderRegistration.tsx, /src/features/diagnostic/pages/ReportApproval/ApprovalQueue.tsx, /src/features/diagnostic/pages/DiagnosticDashboard.tsx[22m
+[2m10:42:42 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/dashboard/components/ModernSidebar.tsx[22m
+[2m10:42:43 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/dashboard/components/ModernSidebar.tsx[22m
+[2m10:43:14 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/dashboard/components/ModernSidebar.tsx[22m
+[2m10:52:19 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/diagnostic/pages/DiagnosticDashboard.tsx[22m
+[2m10:52:21 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/diagnostic/pages/DiagnosticDashboard.tsx[22m
+[2m10:52:21 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/diagnostic/pages/DiagnosticDashboard.tsx[22m
+[2m10:52:21 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/diagnostic/pages/DiagnosticDashboard.tsx[22m
+[2m10:52:49 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/app/App.tsx[22m
+[2m10:53:17 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/app/App.tsx[22m
+[2m10:53:18 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/app/App.tsx[22m
+[2m10:53:18 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/app/App.tsx[22m
+[2m10:55:13 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/app/App.tsx[22m
+[2m10:55:23 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/app/App.tsx[22m
+[2m10:55:26 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/diagnostic/pages/DiagnosticDashboard.tsx[22m
+[2m10:59:43 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/diagnostic/pages/DiagnosticProcessPage.tsx, /src/features/diagnostic/pages/DiagnosticDashboard.tsx[22m
+[2m10:59:43 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/diagnostic/pages/DiagnosticProcessPage.tsx, /src/features/diagnostic/pages/DiagnosticDashboard.tsx[22m
+[2m10:59:52 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/diagnostic/pages/DiagnosticProcessPage.tsx, /src/features/diagnostic/pages/DiagnosticDashboard.tsx[22m
+[2m10:59:52 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/diagnostic/pages/DiagnosticProcessPage.tsx, /src/features/diagnostic/pages/DiagnosticDashboard.tsx[22m
+[2m10:59:52 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/diagnostic/pages/DiagnosticProcessPage.tsx, /src/features/diagnostic/pages/DiagnosticDashboard.tsx[22m
+[2m11:04:14 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/diagnostic/pages/DiagnosticDashboard.tsx[22m
+[2m11:04:14 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/diagnostic/pages/DiagnosticDashboard.tsx[22m
+[2m11:35:38 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/dashboard/components/ModernSidebar.tsx[22m
+[2m11:35:38 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/dashboard/components/ModernSidebar.tsx[22m
+[2m11:35:57 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/dashboard/components/ModernSidebar.tsx[22m
+[2m11:35:57 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/dashboard/components/ModernSidebar.tsx[22m
+[2m11:35:58 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/dashboard/components/ModernSidebar.tsx[22m
+[2m11:36:35 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/dashboard/components/ModernSidebar.tsx[22m
+[2m11:36:35 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/dashboard/components/ModernSidebar.tsx[22m
+[2m11:36:35 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/dashboard/components/ModernSidebar.tsx[22m
+[2m11:41:57 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/diagnostic/pages/DiagnosticDashboard.tsx[22m
+[2m11:41:57 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/diagnostic/pages/DiagnosticDashboard.tsx[22m
+[2m11:42:09 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/diagnostic/pages/DiagnosticDashboard.tsx[22m
+[2m11:42:09 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/diagnostic/pages/DiagnosticDashboard.tsx[22m
+[2m11:42:10 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/diagnostic/pages/DiagnosticDashboard.tsx[22m
+[2m11:45:27 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/diagnostic/pages/DiagnosticDashboard.tsx[22m
+[2m11:45:29 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/diagnostic/pages/DiagnosticDashboard.tsx[22m
+[2m11:45:29 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/diagnostic/pages/DiagnosticDashboard.tsx[22m
+[2m11:45:32 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/diagnostic/pages/DiagnosticDashboard.tsx[22m
+[2m11:46:35 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/diagnostic/pages/DiagnosticDashboard.tsx[22m
+[2m11:46:35 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/diagnostic/pages/DiagnosticDashboard.tsx[22m
+[2m11:46:39 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/diagnostic/pages/DiagnosticDashboard.tsx[22m
+[2m11:46:47 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/diagnostic/pages/DiagnosticDashboard.tsx[22m
+[2m11:46:49 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/diagnostic/pages/DiagnosticDashboard.tsx[22m
+[2m11:46:56 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/diagnostic/pages/DiagnosticDashboard.tsx[22m
+[2m11:46:59 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/diagnostic/pages/DiagnosticDashboard.tsx[22m
+[2m11:46:59 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/diagnostic/pages/DiagnosticDashboard.tsx[22m
+[2m11:47:02 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/diagnostic/pages/DiagnosticDashboard.tsx[22m
+[2m11:47:26 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/diagnostic/pages/DiagnosticDashboard.tsx[22m
+[2m11:47:26 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/diagnostic/pages/DiagnosticDashboard.tsx[22m
+[2m11:47:27 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/diagnostic/pages/DiagnosticDashboard.tsx[22m
+[2m11:47:29 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/diagnostic/pages/DiagnosticDashboard.tsx[22m
+[2m11:48:42 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/diagnostic/pages/DiagnosticDashboard.tsx[22m
+[2m11:48:57 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/diagnostic/pages/DiagnosticDashboard.tsx[22m
+[2m11:49:00 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/diagnostic/pages/DiagnosticDashboard.tsx[22m
+[2m11:49:15 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/diagnostic/pages/DiagnosticDashboard.tsx[22m
+[2m11:49:16 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/diagnostic/pages/DiagnosticDashboard.tsx[22m
+[2m11:49:21 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/diagnostic/pages/DiagnosticDashboard.tsx[22m
+[2m11:49:24 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/diagnostic/pages/DiagnosticDashboard.tsx[22m
+[2m11:49:26 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/diagnostic/pages/DiagnosticDashboard.tsx[22m
+[2m11:49:26 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/diagnostic/pages/DiagnosticDashboard.tsx[22m
+[2m11:49:34 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/diagnostic/pages/DiagnosticDashboard.tsx[22m
+[2m11:49:34 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/diagnostic/pages/DiagnosticDashboard.tsx[22m
+[2m11:49:35 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/diagnostic/pages/DiagnosticDashboard.tsx[22m
+[2m11:49:45 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/diagnostic/pages/DiagnosticDashboard.tsx[22m
+[2m11:49:45 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/diagnostic/pages/DiagnosticDashboard.tsx[22m
+[2m11:49:47 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/diagnostic/pages/DiagnosticDashboard.tsx[22m
+[2m11:49:50 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/diagnostic/pages/DiagnosticDashboard.tsx[22m
+[2m11:49:50 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/diagnostic/pages/DiagnosticDashboard.tsx[22m
+[2m11:50:45 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/diagnostic/pages/DiagnosticDashboard.tsx[22m
+[2m11:50:45 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/diagnostic/pages/DiagnosticDashboard.tsx[22m
+[2m11:50:56 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/diagnostic/pages/DiagnosticDashboard.tsx[22m
+[2m11:51:09 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/diagnostic/pages/DiagnosticDashboard.tsx[22m
+[2m11:51:09 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/diagnostic/pages/DiagnosticDashboard.tsx[22m
+[2m11:51:26 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/diagnostic/pages/DiagnosticDashboard.tsx[22m
+[2m11:51:33 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/diagnostic/pages/DiagnosticDashboard.tsx[22m
+[2m11:52:16 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/diagnostic/pages/DiagnosticDashboard.tsx[22m
+[2m11:57:15 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/diagnostic/pages/DiagnosticDashboard.tsx[22m
+[2m11:57:15 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/diagnostic/pages/DiagnosticDashboard.tsx[22m
+[2m12:23:28 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/diagnostic/pages/DiagnosticProcessPage.tsx[22m
+[2m3:04:50 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/diagnostic/pages/DiagnosticDashboard.tsx[22m
+[2m3:04:51 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/diagnostic/pages/DiagnosticDashboard.tsx[22m
