@@ -1,0 +1,10 @@
+export { default as PatientRegistration } from './PatientRegistration/PatientRegistration';
+export { default as LabOrderRegistration } from './LabOrder/LabOrderRegistration';
+export { default as SampleCollection } from './SampleCollection/SampleCollection';
+export { default as ResultEntry } from './ResultEntry/ResultEntry';
+export { default as ApprovalQueue } from './ReportApproval/ApprovalQueue';
+export { default as TestMaster } from './Test Master/TestMaster';
+export { default as SubTestMasterPage } from './Test Master/SubTestMasterPage';
+export { default as DiagnosticBillingPage } from './Billing/DiagnosticBillingPage';
+export { default as PackagePanelPage } from './PackagePanel/PackagePanelPage';
+export { default as DiagnosticPatientRegistry } from './DiagnosticPatientRegistry';
